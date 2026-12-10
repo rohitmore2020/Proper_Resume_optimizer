@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/.next/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Uploads & Logs
+uploads/
+*.log
+
+# OS
+.DS_Store
