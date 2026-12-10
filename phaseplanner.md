@@ -12,7 +12,7 @@ This document tracks the phase-by-phase design, implementation, testing, and ver
 ## Progress Checklist
 
 - [x] **Phase 1:** Project Inspection and Architecture
-- [ ] **Phase 2:** Backend Foundation (FastAPI, PostgreSQL, Alembic, Auth & RBAC)
+- [x] **Phase 2:** Backend Foundation (FastAPI, PostgreSQL, Alembic, Auth & RBAC)
 - [ ] **Phase 3:** Resume Processing & AI/ML Engine (Parsing, ATS Scoring, Embeddings, AI Suggestions, PDF Export)
 - [ ] **Phase 4:** Recruiter Module (Job Management, Applications, Candidate Ranking, Analytics)
 - [ ] **Phase 5:** Frontend (Next.js App Router, Landing, Auth, Job Seeker & Recruiter Dashboards)
