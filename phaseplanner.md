@@ -14,11 +14,11 @@ This document tracks the phase-by-phase design, implementation, testing, and ver
 - [x] **Phase 1:** Project Inspection and Architecture
 - [x] **Phase 2:** Backend Foundation (FastAPI, PostgreSQL, Alembic, Auth & RBAC)
 - [x] **Phase 3:** Resume Processing & AI/ML Engine (Parsing, ATS Scoring, Embeddings, AI Suggestions, PDF Export)
-- [ ] **Phase 4:** Recruiter Module (Job Management, Applications, Candidate Ranking, Analytics)
-- [ ] **Phase 5:** Frontend (Next.js App Router, Landing, Auth, Job Seeker & Recruiter Dashboards)
-- [ ] **Phase 6:** End-to-End Integration (Frontend ↔ Backend Workflows & Bug Fixes)
-- [ ] **Phase 7:** Infrastructure & Testing (Dockerfiles, Docker Compose, Automated Test Suite)
-- [ ] **Phase 8:** Final Polish & Documentation (UI/UX Polish, README, API Docs, ER Diagram, Setup Guide)
+- [x] **Phase 4:** Recruiter Module (Job Management, Applications, Candidate Ranking, Analytics)
+- [x] **Phase 5:** Frontend (Next.js App Router, Landing, Auth, Job Seeker & Recruiter Dashboards)
+- [x] **Phase 6:** End-to-End Integration (Frontend ↔ Backend Workflows & Bug Fixes)
+- [x] **Phase 7:** Infrastructure & Testing (Dockerfiles, Docker Compose, Automated Test Suite)
+- [x] **Phase 8:** Final Polish & Documentation (UI/UX Polish, README, API Docs, ER Diagram, Setup Guide)
 
 ---
 

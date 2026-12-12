@@ -4,7 +4,18 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routers import ats, auth, resume_analysis, resumes, users
+from app.api.routers import (
+    analytics,
+    applications,
+    ats,
+    auth,
+    candidates,
+    jobs,
+    ranking,
+    resume_analysis,
+    resumes,
+    users,
+)
 from app.core.config import get_settings
 from app.core.database import Base, engine
 from app.core.redis_client import cache_client
@@ -58,6 +69,11 @@ def create_app() -> FastAPI:
     app.include_router(resumes.router, prefix=settings.API_V1_PREFIX)
     app.include_router(resume_analysis.router, prefix=settings.API_V1_PREFIX)
     app.include_router(ats.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(jobs.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(applications.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(candidates.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(ranking.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(analytics.router, prefix=settings.API_V1_PREFIX)
 
     return app
 
